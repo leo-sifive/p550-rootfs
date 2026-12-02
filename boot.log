@@ -1,0 +1,288 @@
+die_num:0,die_ordinal:0
+Firmware version:1.5;disable ECC
+PHY0 training process:100%
+PHY1 training process:100%
+DDR type:LPDDR5;Size:16GB,Data Rate:6400MT/s
+DDR self test OK
+
+USB: error in submission: ep129 --> -22
+
+USB: bulk_in_complete --> -22, 0/13
+
+OpenSBI v1.9-39-g35511bc6
+   ____                    _____ ____ _____
+  / __ \                  / ____|  _ \_   _|
+ | |  | |_ __   ___ _ __ | (___ | |_) || |
+ | |  | | '_ \ / _ \ '_ \ \___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|____/_____|
+        | |
+        |_|
+
+Platform Name               : SiFive HiFive Premier P550
+Platform Features           : medeleg
+Platform HART Count         : 4
+Platform HART Protection    : eic7700_pmp
+Platform IPI Device         : aclint-mswi
+Platform Timer Device       : aclint-mtimer @ 1000000Hz
+Platform Console Device     : uart8250
+Platform HSM Device         : eic770x_hsm
+Platform PMU Device         : ---
+Platform Reboot Device      : hfp_reset
+Platform Shutdown Device    : hfp_reset
+Platform Suspend Device     : ---
+Platform CPPC Device        : ---
+Firmware Base               : 0x80000000
+Firmware Size               : 621 KB
+Firmware RW Offset          : 0x80000
+Firmware RW Size            : 109 KB
+Firmware Heap Offset        : 0x8f000
+Firmware Heap Size          : 49 KB (total), 1 KB (reserved), 25 KB (used), 22 KB (free)
+Firmware Scratch Size       : 4096 B (total), 512 B (used), 3584 B (free)
+Runtime SBI Version         : 3.0
+Standard SBI Extensions     : time,rfnc,ipi,base,hsm,srst,pmu,dbcn,fwft,legacy,dbtr,sse
+Experimental SBI Extensions : none
+
+Domain0 Name                : root
+Domain0 Boot HART           : 3
+Domain0 HARTs               : 0x0*,0x1*,0x2*,0x3*
+Domain0 Region00            : 0x0000000080000000-0x00000000800fffff M: (F,R,W,X) S/U: ()
+Domain0 Region01            : 0x000000c000000000-0x000000c0000fffff M: (I,F,R,W,X) S/U: ()
+Domain0 Region02            : 0x0000000002000000-0x000000000200ffff M: (I,R,W) S/U: ()
+Domain0 Region03            : 0x0000000000000000-0x000000007fffffff M: (I,R,W) S/U: (R,W)
+Domain0 Region04            : 0x0000000000000000-0x0000000fffffffff M: (R,W) S/U: (R,W,X)
+Domain0 Region05            : 0x0000000000000000-0x0000007fffffffff M: (I) S/U: ()
+Domain0 Region06            : 0x0000000000000000-0xffffffffffffffff M: () S/U: (R,W,X)
+Domain0 Next Address        : 0x0000000080200000
+Domain0 Next Arg1           : 0x0000000082200000
+Domain0 Next Mode           : S-mode
+Domain0 SysReset            : yes
+Domain0 SysSuspend          : yes
+
+Boot HART ID                : 3
+Boot HART Domain            : root
+Boot HART Priv Version      : v1.11
+Boot HART Base ISA          : rv64imafdchx
+Boot HART ISA Extensions    : sscofpmf,zihpm,sdtrig
+Boot HART PMP Count         : 8
+Boot HART PMP Granularity   : 12 bits
+Boot HART PMP Address Bits  : 39
+Boot HART MHPM Info         : 4 (0x00000078)
+Boot HART Debug Triggers    : 4 triggers
+Boot HART MIDELEG           : 0x0000000000002666
+Boot HART MEDELEG           : 0x0000000000f0b509
+
+
+U-Boot 2024.01 (Aug 05 2026 - 07:13:12 +0000)
+
+CPU:   rv64imafdc_zba_zbb
+Model: SiFive HiFive Premier P550
+DRAM:  16 GiB
+Core:  174 devices, 30 uclasses, devicetree: board
+Warning: Device tree includes old 'u-boot,dm-' tags: please fix by 2023.07!
+MMC:   sdhci@50450000: 0, sd@50460000: 1, sdio@50470000: 2
+Loading Environment from SPIFlash... SF: Detected w25q128fw with page size 256 Bytes, erase size 4 KiB, total 16 MiB
+OK
+[VO][INFO] display_init:480 Die[0] Eswin UBOOT DRM driver version: v1.0.1
+[VO][INFO] display_init:518 no display connected!
+[VO][INFO] display_init:480 Die[0] Eswin UBOOT DRM driver version: v1.0.1
+[VO][INFO] display_init:518 no display connected!
+[VO][INFO] display_init:480 Die[0] Eswin UBOOT DRM driver version: v1.0.1
+[VO][INFO] display_init:518 no display connected!
+[VO][INFO] display_init:480 Die[0] Eswin UBOOT DRM driver version: v1.0.1
+[VO][INFO] display_init:518 no display connected!
+[VO][INFO] display_init:480 Die[0] Eswin UBOOT DRM driver version: v1.0.1
+[VO][INFO] display_init:518 no display connected!
+In:    serial,usbkbd
+Out:   vidconsole,serial
+Err:   vidconsole,serial
+Success to initialize SPI flash at spi@51800000
+Get som info from flash
+ERROR: No valid SOM Board info
+[VO][INFO] display_init:480 Die[0] Eswin UBOOT DRM driver version: v1.0.1
+[VO][INFO] display_init:518 no display connected!
+Cpu volatge need boost above 1.6 Ghz!
+Net:   eth0: ethernet@50400000
+Working FDT set to eecfe4f0
+starting USB...
+Bus usb1@50490000: Register 2000140 NbrPorts 2
+Starting the controller
+USB XHCI 1.10
+scanning bus usb1@50490000 for devices... 3 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+No SATA device found!
+Hit any key to stop autoboot:  0
+6417 bytes read in 24 ms (260.7 KiB/s)
+31744000 bytes read in 394 ms (76.8 MiB/s)
+Moving Image from 0x84000000 to 0x80200000, end=820bf000
+## Flattened Device Tree blob at 8c000000
+   Booting using the fdt blob at 0x8c000000
+Working FDT set to 8c000000
+   Using Device Tree in place at 000000008c000000, end 000000008c004910
+Working FDT set to 8c000000
+
+Starting kernel ...
+
+[    0.000000] Booting Linux on hartid 3
+[    0.000000] Linux version 7.4.0-rc5 (lliang@sw08.internal.sifive.com) (riscv64-unknown-linux-gnu-gcc (SiFive GCC-Linux 5.0.4) 15.2.1 20250913, GNU ld (SiFive Binutils-Linux 5.0.4) 2.45.1) #1 SMP PREEMPT_DYNAMIC Wed Dec  2 04:32:04 PST 2026
+[    0.000000] Machine model: SiFive HiFive Premier P550
+[    0.000000] SBI specification v3.0 detected
+[    0.000000] SBI implementation ID=0x1 Version=0x10009
+[    0.000000] SBI TIME extension detected
+[    0.000000] SBI IPI extension detected
+[    0.000000] SBI RFENCE extension detected
+[    0.000000] SBI SRST extension detected
+[    0.000000] SBI DBCN extension detected
+[    0.000000] SBI FWFT extension detected
+[    0.000000] earlycon: sbi0 I/O:0x0 (options '')
+[    0.000000] printk: legacy bootconsole [sbi0] enabled
+[    0.000000] efi: UEFI not found.
+[    0.000000] OF: reserved mem: 0x00000000dfff0000..0x00000000dfffffff (64 KiB) nomap non-reusable lpcpures@dfff0000
+[    0.000000] OF: reserved mem: 0x00000000e0000000..0x00000000e1ffffff (32768 KiB) nomap non-reusable region@e0000000
+[    0.000000] OF: reserved mem: 0x0000000080000000..0x00000000800fffff (1024 KiB) nomap non-reusable mmode_resv0@80000000
+[    0.000000] SBI HSM extension detected
+[    0.000000] riscv: base ISA extensions acdfhim
+[    0.000000] riscv: ELF capabilities acdfim
+[    0.000000] Ticket spinlock: enabled
+[    0.000000] Zone ranges:
+[    0.000000]   DMA32    [mem 0x0000000080000000-0x00000000ffffffff]
+[    0.000000]   Normal   [mem 0x0000000100000000-0x000000047fffffff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000080000000-0x00000000800fffff]
+[    0.000000]   node   0: [mem 0x0000000080100000-0x00000000dffeffff]
+[    0.000000]   node   0: [mem 0x00000000dfff0000-0x00000000e1ffffff]
+[    0.000000]   node   0: [mem 0x00000000e2000000-0x000000047fffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000080000000-0x000000047fffffff]
+[    0.000000] percpu: Embedded 31 pages/cpu s88984 r8192 d29800 u126976
+[    0.000000] Kernel command line: earlycon=sbi console=ttyS0,115200n8
+[    0.000000] printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[    0.000000] Dentry cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+[    0.000000] software IO TLB: area num 4.
+[    0.000000] software IO TLB: mapped [mem 0x00000000fbfff000-0x00000000fffff000] (64MB)
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 4194304
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] Dynamic Preempt: lazy
+[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000] rcu:     RCU event tracing is enabled.
+[    0.000000] rcu:     RCU restricting CPUs from NR_CPUS=256 to nr_cpu_ids=4.
+[    0.000000]  Trampoline variant of Tasks RCU enabled.
+[    0.000000]  Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] RCU Tasks: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] riscv-intc: 64 local interrupts mapped
+[    0.000000] riscv: providing IPIs using SBI IPI extension
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.000000] clocksource: riscv_clocksource: mask: 0xffffffffffffffff max_cycles: 0x1d854df40, max_idle_ns: 3526361616960 ns
+[    0.000002] sched_clock: 64 bits at 1000kHz, resolution 1000ns, wraps every 2199023255500ns
+[    0.008583] Console: colour dummy device 80x25
+[    0.012986] Calibrating delay loop (skipped), value calculated using timer frequency.. 2.00 BogoMIPS (lpj=4000)
+[    0.023103] pid_max: default: 32768 minimum: 301
+[    0.028122] Mount-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.035689] Mountpoint-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.044098] VFS: Finished mounting rootfs on nullfs
+[    0.051463] riscv: ELF compat mode unsupported
+[    0.051481] ASID allocator disabled (0 bits)
+[    0.060308] rcu: Hierarchical SRCU implementation.
+[    0.065029] rcu:     Max phase no-delay instances is 1000.
+[    0.070621] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    0.078901] EFI services will not be available.
+[    0.083700] smp: Bringing up secondary CPUs ...
+[    0.091255] smp: Brought up 1 node, 4 CPUs
+[    0.095507] Memory: 16319732K/16777216K available (12499K kernel code, 5075K rwdata, 6144K rodata, 5444K init, 483K bss, 453012K reserved, 0K cma-reserved)
+[    0.110255] devtmpfs: initialized
+[    0.115746] posixtimers hash table entries: 2048 (order: 3, 32768 bytes, linear)
+[    0.123185] futex hash table entries: 1024 (65536 bytes on 1 NUMA nodes, total 64 KiB, linear).
+[    0.132791] DMI: not present or invalid.
+[    0.137098] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.143302] DMA: preallocated 2048 KiB GFP_KERNEL pool for atomic allocations
+[    0.150419] DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.158467] audit: initializing netlink subsys (disabled)
+[    0.164149] audit: type=2000 audit(0.092:1): state=initialized audit_enabled=0 res=1
+[    0.164590] thermal_sys: Registered thermal governor 'step_wise'
+[    0.171940] cpuidle: using governor menu
+[    0.182307] CCACHE: 4 banks, 16 ways, sets/bank=1024, bytes/block=64
+[    0.188589] CCACHE: Index of the largest way enabled: 0
+[    0.197182] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.203939] HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.211602] ACPI: Interpreter disabled.
+[    0.215590] iommu: Default domain type: Translated
+[    0.220302] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.227630] SCSI subsystem initialized
+[    0.231783] usbcore: registered new interface driver usbfs
+[    0.237237] usbcore: registered new interface driver hub
+[    0.242595] usbcore: registered new device driver usb
+[    0.248413] Advanced Linux Sound Architecture Driver Initialized.
+[    0.255567] vgaarb: loaded
+[    0.258605] clocksource: Switched to clocksource riscv_clocksource
+[    0.277059] pnp: PnP ACPI: disabled
+[    0.280931] NET: Registered PF_INET protocol family
+[    0.286103] IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.302703] tcp_listen_portaddr_hash hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    0.311336] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.319113] TCP established hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.327647] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[    0.336174] TCP: Hash tables configured (established 131072 bind 65536)
+[    0.342829] UDP hash table entries: 8192 (order: 7, 524288 bytes, linear)
+[    0.349950] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.356361] RPC: Registered named UNIX socket transport module.
+[    0.362254] RPC: Registered udp transport module.
+[    0.366949] RPC: Registered tcp transport module.
+[    0.371666] RPC: Registered tcp-with-tls transport module.
+[    0.377198] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.401405] cpu2: scalar unaligned word access speed is 0.00x byte access speed (slow)
+[    0.401408] cpu3: scalar unaligned word access speed is 0.00x byte access speed (slow)
+[    0.401498] cpu1: scalar unaligned word access speed is 0.00x byte access speed (slow)
+[    0.401683] cpu0: scalar unaligned word access speed is 0.00x byte access speed (slow)
+[    0.433179] PCI: CLS 0 bytes, default 64
+[    0.437230] NET: Registered PF_INET6 protocol family
+[    0.443372] Segment Routing with IPv6
+[    0.447018] In-situ OAM (IOAM) with IPv6
+[    0.452432] workingset: timestamp_bits=46 (anon: 41) max_order=22 bucket_order=0 (anon: 0)
+[    0.461469] Key type nfs_keyring registered
+[    0.466152] NFS: Registering the id_resolver key type
+[    0.471213] Key type id_resolver registered
+[    0.475349] Key type id_legacy registered
+[    0.479426] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[    0.486126] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[    0.493935] 9p: Installing v9fs 9p2000 file system support
+[    0.499721] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 244)
+[    0.507369] io scheduler mq-deadline registered
+[    0.511856] io scheduler kyber registered
+[    0.515957] io scheduler bfq registered
+[    0.526787] riscv-plic: interrupt-controller@c000000: mapped 521 interrupts with 4 handlers for 8 contexts.
+[    0.637471] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.646876] printk: console [ttyS0] disabled
+[    0.671664] 50900000.serial: ttyS0 MMIO32:0x0000000050900000 (irq = 44, base_baud = 12500000) is a 16550A
+[    0.681356] printk: console [ttyS0] enabled
+[    0.681356] printk: console [ttyS0] enabled
+[    0.689625] printk: legacy bootconsole [sbi0] disabled
+[    0.689625] printk: legacy bootconsole [sbi0] disabled
+[    0.721919] 50920000.serial: ttyS1 MMIO32:0x0000000050920000 (irq = 45, base_baud = 12500000) is a 16550A
+[    0.740586] loop: module loaded
+[    0.743775] e1000e: Intel(R) PRO/1000 Network Driver
+[    0.743783] e1000e: Copyright(c) 1999 - 2015 Intel Corporation.
+[    0.744751] usbcore: registered new interface driver uas
+[    0.744831] usbcore: registered new interface driver usb-storage
+[    0.745129] mousedev: PS/2 mouse device common for all mice
+[    0.747512] usbcore: registered new interface driver usbhid
+[    0.747523] usbhid: USB HID core driver
+[    0.747996] riscv-pmu-sbi: SBI PMU extension is available
+[    0.748030] riscv-pmu-sbi: 16 firmware and 6 hardware counters
+[    0.753839] NET: Registered PF_PACKET protocol family
+[    0.753902] 9pnet: Installing 9P2000 support
+[    0.753994] Key type dns_resolver registered
+[    0.798164] clk: Disabling unused clocks
+[    0.798177] PM: genpd: Disabling unused power domains
+[    0.798195] ALSA device list:
+[    0.798199]   No soundcards found.
+[    0.819119] Freeing unused kernel image (initmem) memory: 5444K
+[    0.822733] Checked W+X mappings: passed, no W+X pages found
+[    0.822752] Run /init as init process
+/bin/sh: can't a[  119.014640] random: crng init done
+
